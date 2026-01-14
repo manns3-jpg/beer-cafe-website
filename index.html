@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Beer Cafe | Beer More. Chill More.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="main-header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span class="beer-icon">🍺</span>
+                    THE BEER CAFE
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#locations">Locate Us</a></li>
+                </ul>
+                <a href="#reservations" class="btn btn-primary">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <img src="./beer_cafe_hero_1768334148246.png" alt="Premium Belgian Beer">
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-tagline">Crafting Experiences, One Pint at a Time</span>
+                    <h1>BEER MORE. <br><span style="color: var(--primary-color);">CHILL MORE.</span></h1>
+                    <p>Step into India's largest beer chain. From signature brews to global craft favorites, we've got
+                        the perfect pour waiting for you.</p>
+                    <div class="hero-actions">
+                        <a href="#locations" class="btn btn-primary">Find a Cafe</a>
+                        <a href="#menu" class="btn btn-outline">Explore Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vibe Section -->
+        <section id="vibe" class="vibe">
+            <div class="container">
+                <div class="vibe-grid">
+                    <div class="vibe-image">
+                        <img src="./beer_cafe_vibe_1768334180648.png" alt="The Beer Cafe Vibe">
+                    </div>
+                    <div class="vibe-text">
+                        <div class="section-header" style="text-align: left;">
+                            <span>Discover the Experience</span>
+                            <h2>THE PERFECT VIBE</h2>
+                        </div>
+                        <h3>Beyond Just Beer.</h3>
+                        <p>Whether it's a mid-week break or a weekend celebration, The Beer Cafe is your neighborhood
+                            sanctuary for great music, better food, and the best brews in town.</p>
+                        <ul class="vibe-features">
+                            <li>✨ 50+ Global Brews on Tap</li>
+                            <li>🎸 Live Music Performances</li>
+                            <li>🍕 Gourmet Pub Grub</li>
+                        </ul>
+                        <a href="#reservations" class="btn btn-primary">Book Your Spot</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu-preview">
+            <div class="container">
+                <div class="section-header">
+                    <span>Explore Our Collection</span>
+                    <h2>OUR FULL MENU</h2>
+                </div>
+
+                <div class="menu-tabs">
+                    <div class="menu-tab active" data-category="brews">Brews</div>
+                    <div class="menu-tab" data-category="bites">Bites</div>
+                    <div class="menu-tab" data-category="cocktails">Mixes</div>
+                </div>
+
+                <!-- Brews category -->
+                <div class="menu-category-grid active" id="brews-grid">
+                    <div class="menu-card item-lager">
+                        <div class="menu-img-container">
+                            <img src="./images/lager_custom.png" alt="Signature Lager">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Signature Lager</h4>
+                            <p>Crisp, golden, and perfectly carbonated. Our local favorite.</p>
+                            <span class="price">₹295</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-fruit-ale">
+                        <div class="menu-img-container">
+                            <img src="./images/fruit_ale.jpg" alt="Fruit Ale">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Fruit Ale</h4>
+                            <p>Refreshing berry notes with a smooth wheat finish.</p>
+                            <span class="price">₹345</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-stout">
+                        <div class="menu-img-container">
+                            <img src="./images/stout.jpg" alt="Oatmeal Stout">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Oatmeal Stout</h4>
+                            <p>Creamy, dark with hints of roasted chocolate and coffee.</p>
+                            <span class="price">₹395</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-wheat">
+                        <div class="menu-img-container">
+                            <img src="./images/wheat_custom.png" alt="Belgian Wheat">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Belgian Wheat</h4>
+                            <p>Citrusy and light with subtle notes of coriander.</p>
+                            <span class="price">₹365</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bites category -->
+                <div class="menu-category-grid" id="bites-grid">
+                    <div class="menu-card item-burger">
+                        <div class="menu-img-container">
+                            <img src="./images/burger.jpg" alt="The Hulk Burger">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>The Hulk Burger</h4>
+                            <p>Double patty, molten cheese, and our secret pub sauce.</p>
+                            <span class="price">₹425</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-wings">
+                        <div class="menu-img-container">
+                            <img src="./images/wings.jpg" alt="Atomic Wings">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Atomic Wings</h4>
+                            <p>Smoked over hickory wood and tossed in ghost chili glaze.</p>
+                            <span class="price">₹375</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-fries">
+                        <div class="menu-img-container">
+                            <img src="./images/fries.jpg" alt="Truffle Fries">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Truffle Fries</h4>
+                            <p>Hand-cut fries, parmesan, and black truffle oil.</p>
+                            <span class="price">₹245</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-pizza">
+                        <div class="menu-img-container">
+                            <img src="./images/pizza.jpg" alt="Pepperoni Pizza">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Pepperoni Pizza</h4>
+                            <p>Thin crust, Italian pepperoni, and fresh mozzarella.</p>
+                            <span class="price">₹495</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cocktails category -->
+                <div class="menu-category-grid" id="cocktails-grid">
+                    <div class="menu-card item-liit">
+                        <div class="menu-img-container">
+                            <img src="./images/liit.jpg" alt="Long Island Ice Tea">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Long Island Ice Tea</h4>
+                            <p>The classic five-spirit mix for the long evening.</p>
+                            <span class="price">₹545</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-martini">
+                        <div class="menu-img-container">
+                            <img src="./images/martini.jpg" alt="Elderflower Martini">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Elderflower Martini</h4>
+                            <p>Elegant, floral, and perfectly chilled.</p>
+                            <span class="price">₹475</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-mojito">
+                        <div class="menu-img-container">
+                            <img src="./images/mojito.jpg" alt="Classic Mojito">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Classic Mojito</h4>
+                            <p>Fresh mint, lime, and Caribbean white rum.</p>
+                            <span class="price">₹425</span>
+                        </div>
+                    </div>
+                    <div class="menu-card item-margarita">
+                        <div class="menu-img-container">
+                            <img src="./images/margarita_custom.png" alt="Spicy Margarita">
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Spicy Margarita</h4>
+                            <p>Tequila, triple sec, lime, and a kick of bird's eye chili.</p>
+                            <span class="price">₹495</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-cta">
+                    <p style="color: var(--text-muted); margin-bottom: 20px;">* Prices are exclusive of taxes.</p>
+                    <a href="#" class="btn btn-outline">Download PDF Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story Section -->
+        <section id="story" class="story">
+            <div class="container">
+                <div class="story-grid">
+                    <div class="story-content">
+                        <div class="section-header" style="text-align: left;">
+                            <span>The Art of the Pour</span>
+                            <h2>OUR CRAFT STORY</h2>
+                        </div>
+                        <p class="story-lead">Born from a passion for the perfect pint, The Beer Cafe isn't just a
+                            bar—it's a celebration of brewing heritage.</p>
+                        <p>We believe that every beer tells a story. From the crisp lagers of Europe to the bold,
+                            experimental IPAs of the modern craft movement, we've curated a global library of brews to
+                            ignite your palate.</p>
+                        <div class="story-stats">
+                            <div class="stat-item">
+                                <h3>50+</h3>
+                                <span>Global Brews</span>
+                            </div>
+                            <div class="stat-item">
+                                <h3>12</h3>
+                                <span>Cities</span>
+                            </div>
+                            <div class="stat-item">
+                                <h3>2012</h3>
+                                <span>Established</span>
+                            </div>
+                        </div>
+                        <a href="#menu" class="btn btn-primary">Discover the Menu</a>
+                    </div>
+                    <div class="story-visual">
+                        <div class="story-img-main">
+                            <img src="./beer_cafe_hero_1768334148246.png" alt="Craft Brewing">
+                        </div>
+                        <div class="story-img-sub">
+                            <img src="./beer_taps_closeup_1768336160108.png" alt="The Pour">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Locations Section -->
+        <section id="locations" class="locations">
+            <div class="container">
+                <div class="section-header">
+                    <span>Neighborhood Spots</span>
+                    <h2>FIND YOUR CAFE</h2>
+                </div>
+                <div class="locations-grid">
+                    <div class="location-card">
+                        <div class="location-info">
+                            <span class="status-tag">Open Now</span>
+                            <h3>Churchgate, Mumbai</h3>
+                            <p>Cambata Building, 42nd, M Karve Rd, Churchgate.</p>
+                            <div class="location-meta">
+                                <span>🕒 11 AM - 12 PM</span>
+                                <span>📞 +91 22 2200 6600</span>
+                            </div>
+                            <div class="location-actions">
+                                <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-sm">Direct
+                                    Directions</a>
+                                <a href="#reservations" class="btn btn-outline btn-sm">Book This Table</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-card">
+                        <div class="location-info">
+                            <span class="status-tag">Happy Hour: 5-8 PM</span>
+                            <h3>Cyber Hub, Gurgaon</h3>
+                            <p>Unit No. 2, Ground Floor, DLF Cyber City, Phase 2.</p>
+                            <div class="location-meta">
+                                <span>🕒 12 PM - 1 AM</span>
+                                <span>📞 +91 124 494 9600</span>
+                            </div>
+                            <div class="location-actions">
+                                <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-sm">Direct
+                                    Directions</a>
+                                <a href="#reservations" class="btn btn-outline btn-sm">Book This Table</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117506.3984920042!2d72.43912901305085!3d23.020155029497563!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848aba5bd449%3A0x4fccd11674f98711!2sAhmedabad%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1704735000000!5m2!1sen!2sin"
+                        width="100%" height="450" style="border:0; border-radius: 20px;" allowfullscreen=""
+                        loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <div class="section-header">
+                    <span>What People Say</span>
+                    <h2>LOVE FROM OUR FANS</h2>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <span class="stars">★★★★★</span>
+                        <p class="review-content">"The best selection of craft beers I've found in Mumbai. The vibe at
+                            Churchgate is absolutely electric on weekends!"</p>
+                        <div class="review-author">
+                            <div class="author-img">RK</div>
+                            <div class="author-info">
+                                <h5>Rohan Kapoor</h5>
+                                <span>Gold Member</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <span class="stars">★★★★★</span>
+                        <p class="review-content">"Cyber Hub's Beer Cafe is my go-to spot for happy hours. The Atomic
+                            Wings and Hulk Burger are legendary!"</p>
+                        <div class="review-author">
+                            <div class="author-img">AS</div>
+                            <div class="author-info">
+                                <h5>Ananya Sharma</h5>
+                                <span>Beer Enthusiast</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <span class="stars">★★★★★</span>
+                        <p class="review-content">"Super fast service and a huge variety. Finally, a place that knows
+                            how to pour a perfect Belgian Ale."</p>
+                        <div class="review-author">
+                            <div class="author-img">MD</div>
+                            <div class="author-info">
+                                <h5>Michael D'souza</h5>
+                                <span>Food Critic</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="section-header" style="margin-bottom: 30px;">
+                <span>Reservation</span>
+                <h2 style="font-size: 2rem;">RESERVE A TABLE</h2>
+            </div>
+            <form id="booking-form" class="booking-form">
+                <div class="form-group">
+                    <label>Select Location</label>
+                    <select required>
+                        <option value="">Choose a Cafe</option>
+                        <option value="mumbai">Churchgate, Mumbai</option>
+                        <option value="gurgaon">Cyber Hub, Gurgaon</option>
+                    </select>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time</label>
+                        <input type="time" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select required>
+                        <option value="2">2 People</option>
+                        <option value="4">4 People</option>
+                        <option value="6">6+ People</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Reserve Table</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">🍺 THE BEER CAFE</div>
+                    <p>India's largest beer chain. Spreading the love for brews since 2012.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <span style="font-size: 1.5rem; cursor: pointer;">𝕏</span>
+                        <span style="font-size: 1.5rem; cursor: pointer;">📸</span>
+                        <span style="font-size: 1.5rem; cursor: pointer;">👤</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 The Beer Cafe. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
